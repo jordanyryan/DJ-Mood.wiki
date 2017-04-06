@@ -15,6 +15,13 @@ Api that takes in the url of an image and ranks your facial expressions in 7 dif
 Happy, Neutral, Disgust, Sad, Angry, Surprised, Fear
 
 
+<br />
+
+http://nordicapis.com/20-emotion-recognition-apis-that-will-leave-you-impressed-and-concerned/
+<br />
+
+List of 20 potentially useful emotion recognition apis 
+
 ---------------------------------------------------------
 Keisha
 <br />
