@@ -17,7 +17,7 @@ Peter
 
 ---------------------------------------------------------
 Tom
-
+[This blog post on the kairos website demonstrates the advantages of certain facial recognition apis over others (I think it is a little biased towards Kairos but after looking at it, Kairos may be the way to go.](https://www.kairos.com/blog/face-recognition-kairos-vs-microsoft-vs-google-vs-amazon-vs-opencv)
 
 ---------------------------------------------------------
 
