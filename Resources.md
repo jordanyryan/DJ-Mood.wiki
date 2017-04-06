@@ -47,14 +47,17 @@ a jQuery plugin for webcams:
 
 https://github.com/infusion/jQuery-webcam
 
-the implementation Kairos used in their example, under "WEBCAM PROCESSING" - little complicated and the actual request-response to the API is in PHP so we would have to sdo that differently
+the implementation Kairos used in their example, under "WEBCAM PROCESSING" - little complicated and the actual request-response to the API is in PHP so we would have to do that differently, but the image capture functionality from here should also work for us
 
 https://github.com/kairosinc/api-examples/blob/master/demo/detect/js/detectDemoApp.js#L110
-
 
 Express basics
 
 https://expressjs.com/en/starter/hello-world.html
+
+An ERB-looking view engine to use with Express
+
+https://github.com/tj/ejs
 
 ---------------------------------------------------------
 Tom
