@@ -38,6 +38,21 @@ https://visual-recognition-demo.mybluemix.net/
 Watsons visual recognition API doesnt have built in emotion detection but you can train classifiers.  Theoretically, this could be used to train an "emotion" classifier with pictures of the user's face in differing expressions.  A standard set of emotions could be gathered at new user setup, and more could be added at any time if the user posed for a new set of pictures.
 
 Initial test - training a classifier with a collection of Trump faces - did not have encouraging results (Watson was not able to place an image definitively with 2 folders of 50 images, contrasting expressions).  The point on these classifiers may not be fine enough to work for this purpose at present.
+---------------------------------------------------------
+## WEBCAM & EXPRESS
+
+a jQuery plugin for webcams:
+
+https://github.com/infusion/jQuery-webcam
+
+the implementation Kairos used in their example, under "WEBCAM PROCESSING" - little complicated and the actual request-response to the API is in PHP so we would have to sdo that differently
+
+https://github.com/kairosinc/api-examples/blob/master/demo/detect/js/detectDemoApp.js#L110
+
+
+Express basics
+
+https://expressjs.com/en/starter/hello-world.html
 
 ---------------------------------------------------------
 Tom
