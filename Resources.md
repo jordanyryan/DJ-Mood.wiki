@@ -19,7 +19,6 @@ Happy, Neutral, Disgust, Sad, Angry, Surprised, Fear
 Keisha
 <br />
 https://www.faceplusplus.com/
-demo: https://www.faceplusplus.com/attributes/
 <br /> 
 
 <br />
