@@ -5,6 +5,7 @@ Link of site - Description
 
 ---------------------------------------------------------
 JD
+<br />
 https://algorithmia.com/algorithms/deeplearning/EmotionRecognitionCNNMBP
 Api that takes in the url of an image and ranks your facial expressions in 7 different possible choices. 
 Happy, Neutral, Disgust, Sad, Angry, Surprised, Fear
