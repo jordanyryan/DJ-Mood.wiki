@@ -38,7 +38,9 @@ https://visual-recognition-demo.mybluemix.net/
 Watsons visual recognition API doesnt have built in emotion detection but you can train classifiers.  Theoretically, this could be used to train an "emotion" classifier with pictures of the user's face in differing expressions.  A standard set of emotions could be gathered at new user setup, and more could be added at any time if the user posed for a new set of pictures.
 
 Initial test - training a classifier with a collection of Trump faces - did not have encouraging results (Watson was not able to place an image definitively with 2 folders of 50 images, contrasting expressions).  The point on these classifiers may not be fine enough to work for this purpose at present.
+
 ---------------------------------------------------------
+
 ## WEBCAM & EXPRESS
 
 a jQuery plugin for webcams:
