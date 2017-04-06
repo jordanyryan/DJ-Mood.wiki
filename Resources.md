@@ -17,7 +17,17 @@ Happy, Neutral, Disgust, Sad, Angry, Surprised, Fear
 
 ---------------------------------------------------------
 Keisha
+<br />
+https://www.faceplusplus.com/
+demo: https://www.faceplusplus.com/attributes/
+<br /> 
 
+<br />
+demo: https://www.faceplusplus.com/attributes/
+<br /> 
+
+
+Website is free for up to 1000 API calls, it claims it can analyze facial attributes such as age, gender, smile intensity, head pose, eye status. The response is  sent back in JSON, also the sample code can be written in Python or Java -_-
 
 ---------------------------------------------------------
 Peter
